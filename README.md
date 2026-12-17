@@ -2,13 +2,15 @@
 
 Personal portfolio site — modern, dark, and intentional.
 
+**Live →** [mehadave.vercel.app](https://mehadave.vercel.app)
+
 ## Tech Stack
 
-- **React 18** + **Vite**
+- **React 18** + **Vite 8**
 - **Tailwind CSS** for styling
 - **Framer Motion** for animations
 - **Lucide React** for icons
-- **React Router v6**
+- **React Router v7**
 
 ## Prerequisites
 
